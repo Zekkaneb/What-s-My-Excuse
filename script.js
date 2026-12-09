@@ -24,10 +24,30 @@ const Verb = [
 "gave me candy (I had to stop and eat it)"
 
 ];
+const So = [
+    "so I couldn't come to work",
+    "so I just could not make it in today",
+    "so if I tried to come in, I would be late",
+    "so looking at my options, I just couldn't come today",
+    "so when this happened, I just could not do anything"
+]
+const Plause = [
+    "Straight up tomfoolery",
+    "Ridiculous, but no crazy",
+    "Betwixed",
+    "Plausable but perculiar",
+    "Clearly Plausble"
+]
+const Level = document.getElementById("Level");
+Level.addEventListener("input", function(){
+    const Pid = Plause[Level.value];
+    document.getElementById("Plause").textContent = Pid;
+});
 
 function MakeExcuse(){
     const RandomNumN = Math.floor(Math.random() * Noun.length);
     const RandomNumV = Math.floor(Math.random() * Verb.length);
-    document.getElementById("display").textContent = Noun[RandomNumN] +" "+ Verb[RandomNumV]; 
+    const RandomNumS = Math.floor(Math.random() * So.length);
+    document.getElementById("display").textContent = Noun[RandomNumN] +" "+ Verb[RandomNumV] + ", " + So[RandomNumS]; 
 
 }
