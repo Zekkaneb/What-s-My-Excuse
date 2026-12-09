@@ -34,7 +34,7 @@ const So = [
 const Plause = [
     "Straight up tomfoolery",
     "Ridiculous, but no crazy",
-    "Betwixed",
+    "Betwixt",
     "Plausable but perculiar",
     "Clearly Plausble"
 ]
